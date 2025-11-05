@@ -1,0 +1,85 @@
+=========================================
+   SocialNet Simulator - COL106
+=========================================
+Enter commands (type EXIT to quit):
+
+User naman added successfully.
+User naman already exists.
+User naman already exists.
+User naman already exists.
+User naman already exists.
+User namand does not exist.
+User namand does not exist.
+Cannot add user as their own friend.
+User namit added successfully.
+Friendship between naman and namit added successfully.
+Failed to add friendship, Maybe namit and naman are already friends.
+Failed to add friendship, Maybe naman and namit are already friends.
+Failed to add friendship, Maybe namit and naman are already friends.
+Friends of naman:
+namit
+Friends of namit:
+naman
+Friends of naman:
+namit
+Friends of namit:
+naman
+User namanit does not exist.
+Friends of naman:
+namit
+User ambar added successfully.
+ambar has no friends.
+User bhupesh added successfully.
+User bhupash added successfully.
+Friendship between naman and bhupesh added successfully.
+Friendship between naman and bhupash added successfully.
+Friendship between naman and ambar added successfully.
+Friends of naman:
+ambar
+bhupash
+bhupesh
+namit
+Friendship between bhupash and bhupesh added successfully.
+User ayush added successfully.
+Friendship between ayush and bhupash added successfully.
+User mihir added successfully.
+Friendship between bhupesh and mihir added successfully.
+User geetansh added successfully.
+Friendship between naman and geetansh added successfully.
+Friendship between bhupesh and geetansh added successfully.
+User ruchika added successfully.
+Friendship between ruchika and bhupesh added successfully.
+Friendship between naman and ruchika added successfully.
+User jiten added successfully.
+Friend suggestions for namit:
+ambar
+bhupash
+bhupesh
+geetansh
+ruchika
+No friend suggestions for namit.
+No friend suggestions for namit.
+Degrees of separation between naman and namit: 1
+User namada does not exist.
+User asmniodan does not exist.
+Degrees of separation between namit and ruchika: 2
+Degrees of separation between ruchika and ambar: 2
+-1
+Post added for naman.
+Post added for naman.
+Post added for namit.
+User aiojfdioaj does not exist.
+User amit does not exist.
+Post added for namit.
+Only non-zero inputs are allowed
+Posts by naman:
+anaoidfhjioa
+naman
+Posts by namit:
+naman
+naoifdjaoifh
+Post added for naman.
+Posts by naman:
+hello
+anaoidfhjioa
+naman
