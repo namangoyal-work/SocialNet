@@ -1,0 +1,62 @@
+add_user naman
+add_user naman
+add_user Naman
+add_user NAMAN
+add_user nAmAN
+add_friend namand naman
+add_friend naman namand
+add_friend naman naman
+add_user namit
+add_friend naman namit
+add_friend namit naman
+add_friend Naman NAMIt
+add_friend NaMit nAMan
+list_friends naman
+list_friends NamiT
+list_friends NaMAN
+list_friends NamIT
+list_friends namanit
+list_friends naman namit
+add_user ambar
+list_friends ambar
+add_user bhupesh
+add_user bhupash
+add_friend naman bhupesh
+add_friend naman bhupash
+add_friend naman ambar
+list_friends naman
+add_friend bhupash bhupesh
+add_user ayush 
+add_friend ayush bhupash
+add_user mihir
+add_friend bhupesh mihir
+add_user geetansh
+add_friend naman geetansh
+add_friend bhupesh geetansh
+add_user ruchika
+add_friend ruchika bhupesh
+add_friend naman ruchika
+
+add_user jiten
+suggest_friends namit 12
+suggest_friends namit -12
+suggest_friends namit 0
+degrees_of_separation naman namit
+degrees_of_separation namit namada
+degrees_of_separation ASMNIODAN diafnd
+degrees_of_separation namit ruchika
+degrees_of_separation ruchika ambar
+degrees_of_separation ruchika jiten
+add_post naman naman
+add_post naman anaoidfhjioa 
+add_post namit naoifdjaoifh
+add_post aiojfdioaj doaihfodiahof d
+add_post amit djioafj 
+add_post namit naman
+output_posts namit naman
+output_posts naman 12
+output_posts namit 32
+add_post naman     
+add_post naman hello
+add_post naman           
+output_posts naman -1
